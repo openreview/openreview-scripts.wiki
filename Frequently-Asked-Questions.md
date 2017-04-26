@@ -2,6 +2,8 @@
 
 ## How do I add members to a group?
 
+Make sure you have installed `openreview-py` first by running `pip install openreview-py`
+
     >>> import openreview
     >>> client = openreview.Client(username='<your_email_address>', password='<your_password>', 
     >>> baseurl='https://openreview.net')
