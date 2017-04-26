@@ -25,9 +25,7 @@ In this example, notice that I have added both the username (~Michael_Spector1) 
 You can remove members from a group in a similar way:
 
 
-`
     >>> iesl = client.remove_members_from_group(iesl, 'michael.l.spector@gmail.com')
     >>> print iesl.members
 
     [iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1', '~Michael_Spector1']
-`
