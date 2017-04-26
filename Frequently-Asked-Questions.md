@@ -3,13 +3,16 @@
 ## How do I add members to a group?
 
     >>> import openreview
-    client = openreview.Client(username='<your_email_address>', password='<your_password>', 
-    baseurl='https://openreview.net')
-    iesl = client.get_group('iesl.cs.umass.edu')
-    print iesl.members
+    >>> client = openreview.Client(username='<your_email_address>', password='<your_password>', 
+    >>> baseurl='https://openreview.net')
+    >>> iesl = client.get_group('iesl.cs.umass.edu')
+    >>> print iesl.members
+    
     [iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1']
-    iesl = client.add_members_to_group(iesl, ['~Michael_Spector1', 'michael.l.spector@gmail.com'])
-    print iesl.members
+    
+    >>> iesl = client.add_members_to_group(iesl, ['~Michael_Spector1', 'michael.l.spector@gmail.com'])
+    >>> print iesl.members
+    
     [iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1', '~Michael_Spector1', 'michael.l.spector@gmail.com']`
 
 
@@ -23,8 +26,8 @@ You can remove members from a group in a similar way:
 
 
 `
-iesl = client.remove_members_from_group(iesl, 'michael.l.spector@gmail.com')
-print iesl.members
+    >>> iesl = client.remove_members_from_group(iesl, 'michael.l.spector@gmail.com')
+    >>> print iesl.members
 
-[iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1', '~Michael_Spector1']
+    [iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1', '~Michael_Spector1']
 `
