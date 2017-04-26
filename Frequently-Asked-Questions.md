@@ -1,15 +1,16 @@
 # Frequently Asked Questions
 
 ## How do I add members to a group?
-`
-import openreview
-client = openreview.Client(username='<your_email_address>', password='<your_password>', baseurl='https://openreview.net')
-iesl = client.get_group('iesl.cs.umass.edu')
-print iesl.members
-[iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1']
-iesl = client.add_members_to_group(iesl, ['~Michael_Spector1', 'michael.l.spector@gmail.com'])
-print iesl.members
-[iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1', '~Michael_Spector1', 'michael.l.spector@gmail.com']`
+
+    >>> import openreview
+    client = openreview.Client(username='<your_email_address>', password='<your_password>', 
+    baseurl='https://openreview.net')
+    iesl = client.get_group('iesl.cs.umass.edu')
+    print iesl.members
+    [iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1']
+    iesl = client.add_members_to_group(iesl, ['~Michael_Spector1', 'michael.l.spector@gmail.com'])
+    print iesl.members
+    [iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1', '~Michael_Spector1', 'michael.l.spector@gmail.com']`
 
 
 When you call "add_members_to_group", the second parameter is a list of group names to be added as members (to the Group object given in the first parameter).
