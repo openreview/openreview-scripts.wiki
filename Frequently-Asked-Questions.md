@@ -15,7 +15,7 @@ Make sure you have installed `openreview-py` first by running `pip install openr
     >>> iesl = client.add_members_to_group(iesl, ['~Michael_Spector1', 'michael.l.spector@gmail.com'])
     >>> print iesl.members
     
-    [iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1', '~Michael_Spector1', 'michael.l.spector@gmail.com']`
+    ['iesl.cs.umass.edu/Admin', u'~Andrew_McCallum1', u'~Melisa_Bok1', '~Michael_Spector1', 'michael.l.spector@gmail.com']`
 
 
 When you call "add_members_to_group", the second parameter is a list of group names to be added as members (to the Group object given in the first parameter).
