@@ -2,9 +2,7 @@
 
 First, run merge-profiles.ipynb in a Jupyter Notebook to perform an interactive merge of two profiles
 
-Then:
-
-Use client.delete_note(openreview.Note) to delete the profile note. So for example:
+Then use client.delete_note(openreview.Note) to delete the profile note. So for example:
 
 ```
 >>> michael_profile2 = client.get_note('~Michael_Spector2')
