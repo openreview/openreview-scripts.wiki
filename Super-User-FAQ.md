@@ -1,6 +1,6 @@
 ## How do I merge two profiles?
 
-First, run merge-profiles.ipynb in a Jupyter Notebook to perform an interactive merge of two profiles
+First, run merge-profiles.ipynb in a Jupyter Notebook to perform an interactive merge of two profiles.
 
 Then use client.delete_note(openreview.Note) to delete the profile note. So for example:
 
