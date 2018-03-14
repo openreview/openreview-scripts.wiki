@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## How do I add members to a group?
 
 Make sure you have installed `openreview-py` first by running `pip install openreview-py`
