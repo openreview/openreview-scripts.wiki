@@ -1,4 +1,4 @@
 **Table of Contents**
 
-* [FAQ](https://github.com/iesl/openreview-scripts/wiki/Frequently-Asked-Questions)
-* * Nested thing
+* [Getting Started](https://github.com/iesl/openreview-scripts/wiki/Getting-Started)
+* [Installation](https://github.com/iesl/openreview-scripts/wiki/Installation)
