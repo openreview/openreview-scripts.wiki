@@ -1,1 +1,1 @@
-Welcome to the openreview-scripts wiki!
+Welcome to the openreview-scripts Wiki. See the sidebar for more information.
