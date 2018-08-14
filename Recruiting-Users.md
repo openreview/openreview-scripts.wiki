@@ -12,7 +12,7 @@ invitations.RecruitReviewers(
 
 This invitation is unusual in that its responding Notes can only be signed by the publicly accessible `(anonymous)` group. This allows users to indicate their acceptance/declination even before they have created an OpenReview account. This Invitation has the following `reply.content` field: 
 ```
-{
+reply.content = {
     'email': {
         'description': 'email address',
         'value-regex': '.*@.*'
