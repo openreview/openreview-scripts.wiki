@@ -6,7 +6,7 @@ The best way to interact with OpenReview's REST API is by using `openreview-py`,
 pip install openreview-py
 ```
 
-You can also clone the [openreview-py github](http://github.com/iesl/openreview-py) repository and install it directly like so:
+You can also clone the [openreview-py github repository](http://github.com/iesl/openreview-py) and install it directly like so:
 
 ```
 pip install <path-to-repo-directory>
