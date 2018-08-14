@@ -32,12 +32,12 @@ Recruitment emails are deployed using the `tools` API:
 ```
 # deploy reviewer invitation
 openreview.tools.recruit_reviewer(client, rev_email, rev_firstname,
-                                 hash_seed = <a random string of integers to randomize the hash>,
-                                 recruit_reviewers_id = <the invitation ID defined above>,
-                                 recruit_message = <a formatted message string to be sent as the email body>,
-                                 recruit_message_subj = <subject line of the email>,
-                                 reviewers_invited_id = <ID of the Group used to contain the list of emails already invited>
-                                 )
+    hash_seed = <a random string of integers to randomize the hash>,
+    recruit_reviewers_id = <the invitation ID defined above>,
+    recruit_message = <a formatted message string to be sent as the email body>,
+    recruit_message_subj = <subject line of the email>,
+    reviewers_invited_id = <ID of the Group used to contain the list of emails already invited>
+)
 ```
 `tools.recruit_reviewer` will add the user to the group with ID `reviewers_invited_id`, and will send an email based on the `recruit_message` and `recruit_message_subj` variables.
 
