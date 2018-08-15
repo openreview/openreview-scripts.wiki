@@ -15,4 +15,4 @@ pip install <path-to-repo-directory>
 ```
 
 ### Examples
-You can find some examples in the [openreview-py docs](https://openreview-py.readthedocs.io/en/latest/samples.html)
+You can find some examples in the [openreview-py docs](https://openreview-py.readthedocs.io/en/latest/samples.html).
