@@ -51,8 +51,6 @@ add_revision_template = {
     'writers': [CONFERENCE_ID],
     'invitees': [CONFERENCE_ID + '/Paper<number>/Authors'],
     'signatures': [CONFERENCE_ID],
-    # 'multiReply': True,
-    'multiReply': None,
     'reply': {
         'referent': '<forum>',
         'forum': '<forum>',
