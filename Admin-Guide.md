@@ -7,5 +7,5 @@ This guide is intended to help administrators and workflow engineers get started
 **If you're interested in running your own conference with OpenReview, please contact us at info@openreview.net to register an account with administrator-level privileges.**
 
 ### Workflow Guides
-* [Conference Setup]()
+* [Conference Setup](https://github.com/iesl/openreview-scripts/wiki/Conference-Setup)
 * [Recruiting Reviewers](https://github.com/iesl/openreview-scripts/wiki/Recruiting-Reviewers)
