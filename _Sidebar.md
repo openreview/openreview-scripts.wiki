@@ -7,4 +7,5 @@
 	* [Notes](https://github.com/iesl/openreview-scripts/wiki/Notes)
 	* [Invitations](https://github.com/iesl/openreview-scripts/wiki/Invitations)
 
-
+* [Admin Guide](https://github.com/iesl/openreview-scripts/wiki/Admin-Guide)
+	* [Recruiting Reviewers](https://github.com/iesl/openreview-scripts/wiki/Recruiting-Reviewers)
