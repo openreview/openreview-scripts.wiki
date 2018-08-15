@@ -1,11 +1,10 @@
 ### Notes
 An OpenReview Note represents a record added to the system - for example, a submitted paper, a comment, a review, etc.
 
-All Notes have a `content` field that can contain arbitrary fields with various kinds of information. For example, a Note representing a paper submission might have a `content` field that looks like this:
+All Notes have a `content` field that can contain arbitrary fields with various kinds of information.
 
+_A simplified example for illustrative purposes:_
 ```
-** A simplified Note
-
 {
   'id': 'xf0zSBd2iufMg',
   'readers': ['everyone'],
@@ -35,4 +34,18 @@ All Notes have a `content` field that can contain arbitrary fields with various 
   }
 }
 ```
-OpenReview Notes cannot simply be added to the system by anyone at any time. A Note can only be posted in response to an _Invitation_. All Notes have an `invitation` field that lists the ID of the _Invitation_ that the Note responds to.
+
+#### `replyto`
+The Note ID of this Note's immediate parent. If this field has the value `null`, then it is the root Note of this Note's discussion forum.
+
+#### `forum`
+The Note ID of this Note's discussion forum. If this Note is the root Note of its discussion forum, its `id` field will match the value in `forum`.
+
+#### `ddate`
+The deletion date of the Note, represented in millisecond Unix time (number of milliseconds since 00:00:00 Coordinated Universal Time, Thursday, 1 January 1970). `ddate` can be set to a time in the future, in which case it acts as a self-destruct date.
+
+#### `invitation`
+The Invitation ID under which this Note is posted. Notes cannot be added to the system by anyone at any time - a Note must be posted in response to an Invitation, and must match that Invitation's constraints. See [Invitations](https://github.com/iesl/openreview-scripts/wiki/Invitations) for more details.
+
+#### `content`
+The purpose of a Note is to store content in the system. The `content` field is a dictionary containing arbitrary fields matching the constraints defined by this Note's Invitation.
