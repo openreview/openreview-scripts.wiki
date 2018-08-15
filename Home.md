@@ -1,6 +1,4 @@
 # What is OpenReview?
-
-OpenReview is:
 - A tool for managing peer reviewing workflows
 - An open-access repository of scientific knowledge
 - A cloud-based database API and web interface
