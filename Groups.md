@@ -51,6 +51,19 @@ The `signatories` field contains a list of Group IDs that have _signatory permis
 **Example**: A reviewing committee (a Group) of three individuals is assigned to review a paper (a Note), but only the senior reviewer on the committee has permission to indicate the committee's approval of the paper. That senior reviewer is a "signatory" of the reviewing committee Group.
 
 #### `members`
-The `members` field contains a list of Group IDs that can be considered members of this Group. Group membership confers the permissions of the Group to its members. 
+The `members` field contains a list of Group IDs that can be considered members of this Group. Group membership confers the permissions of the Group to its members.
 
 **Example**: A submitted paper (a Note) has the Group ID `ICLR.cc/2018/Conference/Reviewers` in its `readers` field. All members of this Reviewers Group therefore have permission to view the contents of the Note.
+
+### Special Groups
+
+There are a handful of special Groups defined by the system:
+
+#### `everyone`
+The `everyone` group represents all entities by default, including guests without a login.
+
+#### `~`
+The `~` group represents all logged in users with a confirmed profile. The group is named this way because Groups representing individuals have IDs that begin with the `~` character: for example, `~Michael_Spector1`
+
+#### '(anonymous)'
+The `(anonymous)` Group represents a completely anonymous user. `everyone` has signatory permission on `(anonymous)`
