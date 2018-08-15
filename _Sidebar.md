@@ -2,7 +2,6 @@
 
 * [Getting Started](https://github.com/iesl/openreview-scripts/wiki/Getting-Started)
 * [Installation](https://github.com/iesl/openreview-scripts/wiki/Installation)
-* [OpenReview Basics](https://github.com/iesl/openreview-scripts/wiki/OpenReview-Basics)
+* [Overview](https://github.com/iesl/openreview-scripts/wiki/Overview)
 
-* Motivations and Goals
-* Technical Overview
+* [Motivations and Goals](https://github.com/iesl/openreview-scripts/wiki/Motivation-and-Goals)

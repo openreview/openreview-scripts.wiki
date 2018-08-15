@@ -1,10 +1,4 @@
-# OpenReview Basics
-
-OpenReview is designed to be a flexible, generic framework for setting up and administering peer reviewing workflows. 
-
-To achieve this flexibility, OpenReview is based on a handful of basic object types that can be combined and recombined in a variety of ways to achieve various functionality. This flexibility means that an extremely wide range of behaviors are possible, but it can come at the cost of complexity during setup. 
-
-This guide is intended to give administrators and researchers a basic introduction to the OpenReview object types and how they interact.
+# Overview
 
 ## Object Types
 The three primary objects in OpenReview are known as _Groups_, _Notes_, and _Invitations_. All objects in OpenReview are represented as JSON objects, and all have the following fields:
@@ -125,4 +119,4 @@ _Invitations_ have a special `reply` field that specifies the constraints on any
   },
   ...
 }
-``` 
+```
