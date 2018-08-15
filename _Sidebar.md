@@ -6,5 +6,6 @@
 	* [Invitations](https://github.com/iesl/openreview-scripts/wiki/Invitations)
 * [Admin Guide](https://github.com/iesl/openreview-scripts/wiki/Admin-Guide)
 	* [Conference Setup](https://github.com/iesl/openreview-scripts/wiki/Conference-Setup)
-	* [Paper Submission](https://github.com/iesl/openreview-scripts/wiki/Paper-Submission)
 	* [Recruiting Reviewers](https://github.com/iesl/openreview-scripts/wiki/Recruiting-Reviewers)
+	* [Paper Submission](https://github.com/iesl/openreview-scripts/wiki/Paper-Submission)
+
