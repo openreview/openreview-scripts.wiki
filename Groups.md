@@ -46,3 +46,11 @@ In addition to the `id`, `readers`, `writers`, and `signatures` fields that all 
 ```
 
 #### `signatories`
+The `signatories` field contains a list of Group IDs that have _signatory permission_ for the Group: they have permission to sign Notes using this Group's identity.
+
+**Example**: A reviewing committee (a Group) of three individuals is assigned to review a paper (a Note), but only the senior reviewer on the committee has permission to indicate the committee's approval of the paper. That senior reviewer is a "signatory" of the reviewing committee Group.
+
+#### `members`
+The `members` field contains a list of Group IDs that can be considered members of this Group. Group membership confers the permissions of the Group to its members. 
+
+**Example**: A submitted paper (a Note) has the Group ID `ICLR.cc/2018/Conference/Reviewers` in its `readers` field. All members of this Reviewers Group therefore have permission to view the contents of the Note.
