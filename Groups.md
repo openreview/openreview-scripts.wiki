@@ -1,10 +1,9 @@
 ### Groups
-An OpenReview _Group_ represents a single entity in the system - for example, a person a group of people, an organization or institution, etc.
+An OpenReview Group represents a single entity in the system - for example, a person a group of people, or an organization or institution.
 
-All _Groups_ have a `members` field, which contains a list of _Group_ IDs that are members of the _Group_. In this way, _Group_ memberships are represent hierarchies of groups and subgroups. _Groups_ are important for controlling permissions, attributing papers and reviewing credit, and protecting anonymity.
+All Groups have a `members` field, which contains a list of Group IDs that are members of the Group. In this way, Group memberships are represent hierarchies of groups and subgroups. Groups are important for controlling permissions, attributing papers and reviewing credit, and protecting anonymity.
 
-
-A simplified example for illustrative purposes:
+_A simplified example for illustrative purposes:_
 ```
 // A group representing UMass Amherst
 {
@@ -25,25 +24,11 @@ A simplified example for illustrative purposes:
 }
 ```
 
-Another example - this time, specific to a hypothetical conference, "CONF 2019":
+### Group Fields
+
+In addition to the `id`, `readers`, `writers`, and `signatures` fields that all OpenReview Objects have, Groups have many type-specific fields. The following JSON represents a simplified Group:
+
 ```
 
-// A group of all reviewers
-{
-  'id': 'CONF/2018/Reviewers',
-  'readers': ['everyone'],
-  'writers': ['CONF/2018'],
-  'signatures': ['CONF/2018'],
-  'members': ['CONF/2018/AnonReviewer1', 'CONF/2018/AnonReviewer2', ...]
-}
-
-// An anonymous Group that protects the identity of the member user
-{
-  'id': 'CONF/2018/AnonReviewer1',
-  'readers': [CONF/2018/Admin'],
-  'writers': ['CONF/2018/Admin'],
-  'signatures': ['CONF/2018'],
-  'members': ['aturing@princeton.edu']
-}
 
 ```
