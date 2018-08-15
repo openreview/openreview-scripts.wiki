@@ -8,5 +8,6 @@ This guide is intended to help administrators and workflow engineers get started
 
 **If you're interested in running your own conference with OpenReview, please contact us at info@openreview.net to register an account with administrator-level privileges.**
 
-
-
+### Admin Cookbooks
+* [Conference Setup]()
+* [Recruiting Reviewers]()
