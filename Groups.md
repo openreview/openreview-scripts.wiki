@@ -29,6 +29,20 @@ _A simplified example for illustrative purposes:_
 In addition to the `id`, `readers`, `writers`, and `signatures` fields that all OpenReview Objects have, Groups have many type-specific fields. The following JSON represents a simplified Group:
 
 ```
-
+{
+  'id': 'ICLR.cc/2018/Conference/Reviewers',
+  'signatures': [ 'ICLR.cc/2018/Conference' ],
+  'signatories': [ 'ICLR.cc/2018/Conference' ],
+  'readers': [
+    'ICLR.cc/2018/Conference',
+    'ICLR.cc/2018/Conference/Area_Chairs',
+    'ICLR.cc/2018/Conference/Program_Chairs'
+  ],
+  'nonreaders': [],
+  'writers': [ 'ICLR.cc/2018/Conference' ],
+  'members': [ '~Alan_M_Turing1', ... ]
+}
 
 ```
+
+#### `signatories`
