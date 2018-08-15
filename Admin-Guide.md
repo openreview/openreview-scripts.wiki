@@ -13,7 +13,7 @@ Conference-specific scripts are found in the [venues](https://github.com/iesl/op
 
 For the first couple years of OpenReview's existence, workflow engineers tended to write one-off scripts that would perform various pieces of functionality. These scripts are left in the repository for record-keeping purposes, but may be out of date, and may not be maintained in the future.
 
-As of Summer 2018, beginning with the ICLR 2019 Conference, we have started encouraging workflow engineers to store conference-specific information and functionality in a Python module. We recommend interacting with this module using a Jupyter Notebook to communicate with the OpenReview servers.
+As of Summer 2018, beginning with the ICLR 2019 Conference, we have started encouraging workflow engineers to store conference-specific information and functionality in a Python module. We recommend interacting with this module using a IPython/Jupyter Notebook to communicate with the OpenReview servers.
 
 ```
 Example: ICLR 2019 directory structure
