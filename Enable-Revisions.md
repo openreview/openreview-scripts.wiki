@@ -46,11 +46,11 @@ papers = client.get_notes(invitation = 'ICLR.cc/2019/Conference/-/Blind_Submissi
 # Template strings will be replaced by their equivalent values in the provided Note object.
 # For example: <forum> will be replaced by the value in Note.forum
 add_revision_template = {
-    'id': CONFERENCE_ID + '/-/Paper<number>/Add_Revision',
+    'id': 'ICLR.cc/2019/Conference/-/Paper<number>/Add_Revision',
     'readers': ['everyone'],
-    'writers': [CONFERENCE_ID],
-    'invitees': [CONFERENCE_ID + '/Paper<number>/Authors'],
-    'signatures': [CONFERENCE_ID],
+    'writers': ['ICLR.cc/2019/Conference'],
+    'invitees': 'ICLR.cc/2019/Conference/Paper<number>/Authors'],
+    'signatures': ['ICLR.cc/2019/Conference'],
     'reply': {
         'referent': '<forum>',
         'forum': '<forum>',
