@@ -8,4 +8,4 @@ This guide is intended to help administrators and workflow engineers get started
 
 ### Workflow Guides
 * [Conference Setup]()
-* [Recruiting Reviewers]()
+* [Recruiting Reviewers](https://github.com/iesl/openreview-scripts/wiki/Recruiting-Reviewers)
