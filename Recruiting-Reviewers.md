@@ -1,5 +1,3 @@
-## Recruiting Users
-
 First, a recruitment Invitation is created, using the Invitation template API:
 ```
 invitations.RecruitReviewers(
