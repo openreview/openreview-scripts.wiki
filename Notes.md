@@ -35,6 +35,8 @@ _A simplified example for illustrative purposes:_
 }
 ```
 
+### Note Fields
+
 #### `replyto`
 The Note ID of this Note's immediate parent. If this field has the value `null`, then it is the root Note of this Note's discussion forum.
 
