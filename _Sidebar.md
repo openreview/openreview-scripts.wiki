@@ -7,5 +7,5 @@
 * [Admin Guide](https://github.com/iesl/openreview-scripts/wiki/Admin-Guide)
 	* [Conference Setup](https://github.com/iesl/openreview-scripts/wiki/Conference-Setup)
 	* [Recruiting Reviewers](https://github.com/iesl/openreview-scripts/wiki/Recruiting-Reviewers)
-	* [Paper Submission](https://github.com/iesl/openreview-scripts/wiki/Paper-Submission)
+	* [Enable Revisions](https://github.com/iesl/openreview-scripts/wiki/Enable-Revisions)
 

@@ -30,3 +30,4 @@ Example: ICLR 2019 directory structure
 ### Workflow Guides
 * [Conference Setup](https://github.com/iesl/openreview-scripts/wiki/Conference-Setup)
 * [Recruiting Reviewers](https://github.com/iesl/openreview-scripts/wiki/Recruiting-Reviewers)
+* [Enable Revisions](https://github.com/iesl/openreview-scripts/wiki/Enable-Revisions)
