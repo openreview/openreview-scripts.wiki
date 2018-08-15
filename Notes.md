@@ -1,7 +1,7 @@
 ### Notes
-An OpenReview _Note_ represents a record added to the system - for example, a submitted paper, a comment, a review, etc.
+An OpenReview Note represents a record added to the system - for example, a submitted paper, a comment, a review, etc.
 
-All _Notes_ have a `content` field that can contain arbitrary fields with various kinds of information. For example, a _Note_ representing a paper submission might have a `content` field that looks like this:
+All Notes have a `content` field that can contain arbitrary fields with various kinds of information. For example, a Note representing a paper submission might have a `content` field that looks like this:
 
 ```
 ** A simplified Note
@@ -35,4 +35,4 @@ All _Notes_ have a `content` field that can contain arbitrary fields with variou
   }
 }
 ```
-OpenReview _Notes_ cannot simply be added to the system by anyone at any time. A _Note_ can only be posted in response to an _Invitation_. All _Notes_ have an `invitation` field that lists the ID of the _Invitation_ that the _Note_ responds to.
+OpenReview Notes cannot simply be added to the system by anyone at any time. A Note can only be posted in response to an _Invitation_. All Notes have an `invitation` field that lists the ID of the _Invitation_ that the Note responds to.
