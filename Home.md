@@ -1,5 +1,11 @@
 # What is OpenReview?
-OpenReview aims to promote openness in scientific communication, particularly the peer review process, by providing a flexible cloud-based web interface and underlying database API enabling the following:
+
+OpenReview is:
+- A tool for managing peer reviewing workflows
+- An open-access repository of scientific knowledge
+- A cloud-based database API and web interface
+
+OpenReview aims to promote openness in scientific communication, particularly the peer review process, by enabling the following:
 
 ### Open Peer Review
 We provide a configurable platform for peer review that generalizes over many subtle gradations of openness, allowing conference organizers, journals, and other "reviewing entities" to configure the specific policy of their choice. We intend to act as a testbed for different policies, to help scientific communities experiment with open scholarship while addressing legitimate concerns regarding confidentiality, attribution, and bias.
