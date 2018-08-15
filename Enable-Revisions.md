@@ -42,9 +42,11 @@ For example:
 # First, get all Notes that will need an Invitation to submit a revision:
 papers = client.get_notes(invitation = 'ICLR.cc/2019/Conference/-/Blind_Submission')
 
-# Define a template. Template strings can be defined with the < > characters.
-# Template strings will be replaced by their equivalent values in the provided Note object.
-# For example: <forum> will be replaced by the value in Note.forum
+'''
+Define a template. Template strings can be defined with the < > characters.
+Template strings will be replaced by their equivalent values in the provided Note object.
+For example: <forum> will be replaced by the value in Note.forum
+'''
 add_revision_template = {
     'id': 'ICLR.cc/2019/Conference/-/Paper<number>/Add_Revision',
     'readers': ['everyone'],
