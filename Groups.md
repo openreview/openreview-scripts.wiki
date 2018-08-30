@@ -59,11 +59,11 @@ The `members` field contains a list of Group IDs that can be considered members 
 
 There are a handful of special Groups defined by the system:
 
-#### `everyone`
+* #### `everyone`
 The `everyone` group represents all entities by default, including guests without a login.
 
-#### `~`
+* #### `~`
 The `~` group represents all logged in users with a confirmed profile. The group is named this way because Groups representing individuals have IDs that begin with the `~` character: for example, `~Michael_Spector1`
 
-#### '(anonymous)'
+* #### '(anonymous)'
 The `(anonymous)` Group represents a completely anonymous user. `everyone` has signatory permission on `(anonymous)`
